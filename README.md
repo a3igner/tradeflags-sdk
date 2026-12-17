@@ -8,10 +8,10 @@ AI agent all reach identical numbers.
 ## Install
 
 ```bash
-pip install "tradeflags @ git+https://github.com/a3igner/tradeflags-sdk.git"
+pip install tradeflags
 ```
 
-Requires Python ≥ 3.8 and `requests`.
+Published on [PyPI](https://pypi.org/project/tradeflags/) as `tradeflags`. Requires Python ≥ 3.8 and `requests`.
 
 ## Quick start
 
