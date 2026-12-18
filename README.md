@@ -1,5 +1,6 @@
 # TradeFlags Python SDK
 
+[![TradeFlags — HK stocks & US stocks: Breadth, Volatility & Accumulator Pricing MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/com.tradeflags/trade-flags-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.tradeflags/trade-flags-mcp)
 [![mcptry](https://mcptry.com/badge/com.tradeflags/trade-flags-mcp)](https://mcptry.com/servers/com.tradeflags/trade-flags-mcp)
 
 A thin, typed client for the TradeFlags API — HK/US market breadth,
