@@ -1,5 +1,7 @@
 # TradeFlags Python SDK
 
+[![mcptry](https://mcptry.com/badge/com.tradeflags/trade-flags-mcp)](https://mcptry.com/servers/com.tradeflags/trade-flags-mcp)
+
 A thin, typed client for the TradeFlags API — HK/US market breadth,
 volatility, term-structure ratios and accumulator pricing. It wraps the same
 kernel the MCP server and the REST API serve, so a script, a notebook and an
